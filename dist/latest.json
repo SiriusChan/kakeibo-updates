@@ -1,11 +1,11 @@
 {
-  "version": "0.6.0",
-  "notes": "サブスクとローンを選択できるようにしました。ローン残額を管理でき、カテゴリ設定は不要になりました。",
-  "pub_date": "2026-12-30T10:32:08Z",
+  "version": "0.7.0",
+  "notes": "収入の記録で支払い方法の代わりに入金先口座を選択できるようにしました。",
+  "pub_date": "2026-12-30T13:21:12Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/SiriusChan/kakeibo-updates/releases/download/v0.6.0/kurashi-kakeibo-0.6.0-x64.msi.zip",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbllQR1d3N0w0MGQvdkhUUDcxQ285UmxPdUxBUlc1MFUwTVF2UFBhTWNEUHJzRW1NQlZmc29QajI4cFVpVnpCSzlUaG4xd3VlQzdIWHgrQWZxajIrVFc3OWlpSzRpc2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjI2NzI4CWZpbGU6a3VyYXNoaS1rYWtlaWJvLTAuNi4wLXg2NC5tc2kuemlwCXZlcnNpb246MC42LjAKVkdvRW5pT0xxamk5TWVRdno1eFpKVlNDOVdHc05HVGVsbmNPSTNOWStjeDJRdFh6VlNkbVcxRTUwYWFaeFp0QUhBTjJhOWFzaS9TSllFR2VLWjNmRGc9PQo="
+      "url": "https://github.com/SiriusChan/kakeibo-updates/releases/download/v0.7.0/kurashi-kakeibo-0.7.0-x64.msi.zip",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbllQR1d3N0w0MFRwNU1oREpqQ2daK3hFcTZqSDZGYWQ3M0o1MlhPRmVlQXBuYUx5Ym1mQVo2RWNxSklOVGNaRllwVkZwT3ROV3VLellFOU44SjRMVElWTUdDSGZIZGdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM2ODcyCWZpbGU6a3VyYXNoaS1rYWtlaWJvLTAuNy4wLXg2NC5tc2kuemlwCXZlcnNpb246MC43LjAKdTNQb0xwU2R3QlRuNHhXbEd3WER2Q1BWb2RVK0I4bW9LQUFtQldEbktobXpBaE02bVN1YVRhVy9nRkU1OXZSOThTbDQvVUxBWGVyTnk2eTlsOTNiQVE9PQo="
     }
   }
 }
