@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
-  "notes": "レシート添付・読み取り、返金、履歴の検索と一括操作、ダッシュボード、予算・分析、カテゴリ、口座・カード、サブスク、資産・貯金目標、AIアドバイスを拡充しました。",
-  "pub_date": "2026-12-30T03:51:59Z",
+  "version": "0.3.0",
+  "notes": "ホームのカード配置・表示を編集可能にし、履歴の絞り込みをポップアップ化しました。AIとレシート読み取りをGeminiに変更し、カテゴリセットを初回起動時のみに表示します。フォントを統一しました。",
+  "pub_date": "2026-12-30T05:36:55Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbllQR1d3N0w0MGJKQkdQWnNCU3ZFc0V5RXg1SjQ4NS9TMUlXZ1AxMHBPSFpLL3FNVjVGWlVUUFA1MTQrYVh5cXFqWEUyT3pOWEJiZVNSU0d2VTJSTnVYMUhYVStFRHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjAyNzE4CWZpbGU6a3VyYXNoaS1rYWtlaWJvLTAuMi4wLXg2NC5tc2kuemlwCXZlcnNpb246MC4yLjAKbGFQLzlTa0c0OFA1ZXNxSGFVUFlLdExGL2RrMXlGcEhON2N2aFYwMFF5Y3dmYXdIMnFxYmE4S1BzUlhtNXM3c0pUd3VZbStJWHBWN1lqeXRBUlhkQUE9PQo=",
-      "url": "https://github.com/SiriusChan/kakeibo-updates/releases/download/v0.2.0/kurashi-kakeibo-0.2.0-x64.msi.zip"
+      "url": "https://github.com/SiriusChan/kakeibo-updates/releases/download/v0.3.0/kurashi-kakeibo-0.3.0-x64.msi.zip",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbllQR1d3N0w0MFJSZEJ1Y1pOR0psd3E0Y1ZvelA0RG5zb1Q1Q0N0RjQrL0ZwcWNWYWN3V3FXT3hkUTFsaWhRYmFzQ2dhUHQrWTd0NFhheTRwRFVaUG1xZzBZNngxdXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA5MDE1CWZpbGU6a3VyYXNoaS1rYWtlaWJvLTAuMy4wLXg2NC5tc2kuemlwCXZlcnNpb246MC4zLjAKd1ZaK1ZwZ1gwcVo4RSs5MVpSY3pZUnV2WXhPcFh1ODF1eldxMmkwMmJEMUVlTkw1Y09WNGVmSEJxRXdyUWZtaFZUUkJMdlErK25haHFveVYxamluQVE9PQo="
     }
   }
 }
