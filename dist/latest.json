@@ -1,11 +1,11 @@
 {
-  "version": "0.3.0",
-  "notes": "ホームのカード配置・表示を編集可能にし、履歴の絞り込みをポップアップ化しました。AIとレシート読み取りをGeminiに変更し、カテゴリセットを初回起動時のみに表示します。フォントを統一しました。",
-  "pub_date": "2026-12-30T05:36:55Z",
+  "version": "0.3.1",
+  "notes": "ホームのカード配置・表示・幅を編集可能にし、履歴の絞り込みをポップアップ化しました。AIとレシート読み取りをGeminiに変更し、カテゴリセットを初回のみ表示します。フォントを統一し、APIキー保存時の表示も修正しました。",
+  "pub_date": "2026-12-30T05:40:19Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/SiriusChan/kakeibo-updates/releases/download/v0.3.0/kurashi-kakeibo-0.3.0-x64.msi.zip",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbllQR1d3N0w0MFJSZEJ1Y1pOR0psd3E0Y1ZvelA0RG5zb1Q1Q0N0RjQrL0ZwcWNWYWN3V3FXT3hkUTFsaWhRYmFzQ2dhUHQrWTd0NFhheTRwRFVaUG1xZzBZNngxdXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA5MDE1CWZpbGU6a3VyYXNoaS1rYWtlaWJvLTAuMy4wLXg2NC5tc2kuemlwCXZlcnNpb246MC4zLjAKd1ZaK1ZwZ1gwcVo4RSs5MVpSY3pZUnV2WXhPcFh1ODF1eldxMmkwMmJEMUVlTkw1Y09WNGVmSEJxRXdyUWZtaFZUUkJMdlErK25haHFveVYxamluQVE9PQo="
+      "url": "https://github.com/SiriusChan/kakeibo-updates/releases/download/v0.3.1/kurashi-kakeibo-0.3.1-x64.msi.zip",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTbllQR1d3N0w0MFU4VmFzc3Y3U0VCTEZEdWp5czdKWEIzZkJSUVR3aHNPT1RhMC9UazNQMEU2ODZWdDVJZE9KNVJTSmk2eG9VOXNWdnovZTdpZEhCVTBVWkUxNG40cHcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjA5MjE5CWZpbGU6a3VyYXNoaS1rYWtlaWJvLTAuMy4xLXg2NC5tc2kuemlwCXZlcnNpb246MC4zLjEKaDR6WWhxVHJqNm04c0E3Z0t2VUw5UVRLSGdsQk90R1BzWlZSTDB5ajdTRlVZUngrcytScHdHdWMzRWJ5N1hBVFM2WEdJYlJ3b1FiN2N0VElpYXFFQ3c9PQo="
     }
   }
 }
